@@ -1,0 +1,33 @@
+footer {
+    width: 100%;
+    background-color: var(--scan-green);
+}
+
+.footer__block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 137px;
+    max-width: 1440px;
+    margin: 0 auto; 
+    padding: 0 60px;
+}
+
+.footer__block-address {
+    text-align: right;
+    line-height: 0.1;
+    color: var(--scan-white);
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 40px;
+}
+
+@media (max-width: 1360px) {
+
+    .footer__block {
+        max-width: 375px;
+        padding: 0 20px;
+    }
+}

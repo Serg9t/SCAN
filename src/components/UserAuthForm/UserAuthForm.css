@@ -1,0 +1,29 @@
+.input {
+    max-height: 90px;
+    min-height: 90px;
+}
+
+.auth-form-error {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 3px;
+    color: red;
+}
+
+.auth-button-div {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.auth-button {
+    width: 305px;
+}
+
+.reset-password {
+    display: block;
+    margin-bottom: 14px;
+    text-align: center;
+    text-decoration: underline;
+    color: var(--scan-blue);
+    margin-top: 10px;
+}

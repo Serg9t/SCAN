@@ -1,0 +1,91 @@
+.carousel__block {
+    margin: 0 auto; 
+    padding: 0 60px;
+    max-width: 1440px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: var(--scan-white);
+}
+
+.carousel__block-container {
+    /* margin: 0 auto;
+    max-width: 1300px;
+    padding: 20px 30px; */
+    display: flex;
+    max-width: 1440px;
+    min-width: 1300px;
+    width: 100%; 
+    align-items: center;
+    justify-content: center;
+    margin: 60px auto 0;
+    /* overflow: hidden; */
+
+}
+
+.carousel__block-track {
+    max-width: 1240px;
+    display: flex;
+    overflow: hidden;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.carousel__block-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel__block-track > * {
+    scroll-snap-align: center;
+}
+
+.carousel-arrow {
+    cursor: pointer;
+    width: 39px;
+    height: 39px;
+}
+
+.left-arrow {
+    transform: scaleX(-1);
+}
+
+.large-image {
+    width: 1307px;
+    height: 575.52px;
+    margin-top: 60px;
+}
+
+
+@media (max-width: 1360px) {
+
+    .carousel__block {
+        padding: 0 14px;
+        max-width: 375px;
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+
+    .carousel__block-image {
+        overflow: hidden; 
+        position: relative;
+    }
+
+    .large-image {
+        width:  auto;
+        height: 392px;
+        margin-top: 50px;
+    }
+
+    .carousel__block-container {
+        max-width: 375px;
+        min-width: 350px;
+        width: 100%; 
+        margin: 14px auto 0;
+    }
+
+    .carousel__block-track {
+        min-width: 300px;
+    }
+}
